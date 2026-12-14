@@ -1,0 +1,61 @@
+18:13:23 | GET chunk 527 | 307 1868
+18:13:32 | GET chunk 196 | 307 1868
+18:13:42 | GET chunk 459 | 307 1868
+18:13:51 | GET chunk 642 | 307 1868
+18:14:00 | GET chunk 260 | 307 1868
+18:14:09 | GET chunk 436 | 307 1868
+18:14:19 | GET chunk 98 | 307 1868
+18:14:43 | GET chunk CatalogPaymentPage | 200 106468
+18:14:53 | GET chunk CartPage | 200 39951
+18:15:04 | GET chunk MultipleAppointmentBundleCheckoutPage | 200 90890
+18:15:27 | GET chunk CatalogConfirmationPage | 200 31828
+18:15:48 | GET chunk ChooseProductPage | 200 19163
+18:16:01 | GET chunk ChooseClassPageBase | 200 45422
+18:16:25 | GET chunk CalendarPage | 200 39858
+18:16:34 | GET chunk MultipleAppointmentBundleClientInformationAndIntakeFormsPage | 200 20796
+18:22:16 | POST upload txt owner=aa5388e2 | 200 151
+18:22:25 | POST upload txt no-owner (control) | 200 151
+18:22:35 | POST upload html owner=aa5388e2 | 200 152
+18:22:54 | GET uploaded html | 000 0
+18:23:12 | GET uploaded html retry | 
+18:23:30 | GET uploaded html pct-encoded | 403 263
+18:23:43 | GET uploaded html plainkey | 403 263
+18:24:04 | GET s3 pathstyle | 403 243
+18:24:26 | pay1 | 500 85
+18:24:36 | pay2 | 500 85
+18:24:45 | pay3 | 500 85
+18:24:55 | pay4 | 401 67
+18:25:29 | q1 | 422 96
+18:25:38 | q2 | 422 96
+18:25:48 | q3 | 422 96
+18:28:12 | POST intent w/ headless token (12500 GBP) | 422 96
+18:28:30 | cf1 | 200 72
+18:28:40 | cf2 | 200 338
+18:28:49 | cf3 | 500 85
+18:29:11 | inj1 | 200 213
+18:29:21 | inj2 | 200 213
+18:29:30 | inj3 | 200 70
+18:30:01 | ing1 | 400 108 0.607917s
+18:30:11 | ing2 | 400 108 0.606200s
+18:30:21 | ing3 | 400 108 2.561077s
+18:31:02 | hng1 owner-hdr=aa5388e2 | 204 0 0.643132s
+18:31:12 | hng2 owner-hdr=aa5388e2 | 204 0 0.631274s
+18:31:21 | hng3 owner-hdr=aa5388e2 | 204 0 0.672146s
+18:31:31 | hng4 owner-hdr=aa5388e2 | 204 0 1.569019s
+18:32:00 | pv_calendar | 404 61
+18:32:09 | pv_classes | 404 61
+18:32:19 | pv_addons | 404 61
+18:32:29 | pv_products | 404 61
+18:32:38 | pv_subscriptions | 404 61
+18:32:48 | pv_timezone | 404 61
+18:33:04 | POST upload 10MB | 200 163 2.419442s
+18:33:21 | POST upload 50MB | 413 17 0.723847s
+18:35:16 | S3 ListBucket probe | 403 263
+18:35:32 | GET paypal/config T1 | 200 144
+18:35:41 | POST paypal/orders T2 | 403 71
+18:35:51 | POST paypal/checkout-url T2 | 403 71
+18:36:01 | ppu1 | 422 83
+18:36:11 | ppu2 | 422 83
+18:36:26 | ppu3 | 422 132
+18:36:37 | ppu4 | 422 132
+18:36:55 | POST ingest nonexistent-owner | 401 67

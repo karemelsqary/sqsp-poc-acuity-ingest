@@ -1,0 +1,12 @@
+HTTP/2 400 
+date: Mon, 14 Dec 2026 18:30:02 GMT
+content-type: application/json
+content-length: 108
+set-cookie: AWSALBTG=Dit50wEIEc65sdL2lo6Dcxd6dhhMOdKk3j9kulzyrUxtvsDuJ3O2ppBE02mPlPnPwa1GPUG9pdTgUP+82h0F19ogJKJpKidXwsX2g86mjvM7e75QUlMUn7cIQnInxydVOObDKXkPBY5niabbEdpx/RJR0ZW5/xubT8Q1rzg9Ik4BnrJLCrI=; Expires=Mon, 21 Dec 2026 18:30:02 GMT; Path=/
+set-cookie: AWSALBTGCORS=Dit50wEIEc65sdL2lo6Dcxd6dhhMOdKk3j9kulzyrUxtvsDuJ3O2ppBE02mPlPnPwa1GPUG9pdTgUP+82h0F19ogJKJpKidXwsX2g86mjvM7e75QUlMUn7cIQnInxydVOObDKXkPBY5niabbEdpx/RJR0ZW5/xubT8Q1rzg9Ik4BnrJLCrI=; Expires=Mon, 21 Dec 2026 18:30:02 GMT; Path=/; SameSite=None; Secure
+server: Apache
+vary: Accept-Encoding,User-Agent
+strict-transport-security: max-age=63072000; preload
+x-content-type-options: nosniff
+x-served-by: churchill
+

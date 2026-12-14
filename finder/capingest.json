@@ -1,0 +1,24 @@
+[
+ [
+  "POST",
+  200,
+  "https://o109687.ingest.sentry.io/api/5899453/envelope/?sentry_version=7&sentry_key=c17ac0179b3441d99b83f462d2cd522d&sentry_client=sentry.javascript.browser%2F8.48.0",
+  "{\"sent_at\":\"2026-12-14T18:30:40.874Z\",\"sdk\":{\"name\":\"sentry.javascript.browser\",\"version\":\"8.48.0\"}}\n{\"type\":\"session\"}\n{\"sid\":\"40610b31f4a34762ab11abe1890e6b88\",\"init\":true,\"started\":\"2026-12-14T18:30:40.872Z\",\"timestamp\":\"2026-12-14T18:30:40.872Z\",\"status\":\"ok\",\"errors\":0,\"attrs\":{\"release\":\"scheduling-frontend-secondo-27e4a254e2fe5d48b7f7e62fe8dd5e7ae015ba50-production\",\"environment\":\"production\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\"}}",
+  "{}",
+  {
+   "content-type": "text/plain;charset=UTF-8"
+  }
+ ],
+ [
+  "POST",
+  204,
+  "https://careers.acuityscheduling.com/api/scheduling/v1/ingest",
+  "{\"template\":\"\",\"event_name\":\"Client_Views_CSP_Page\",\"owner\":\"aa5388e2\",\"product_area\":\"scheduling_csp_pylon\",\"is_chat_available\":false,\"action\":\"view\",\"object_type\":\"page\",\"direct_link_params\":\"\",\"traffic_source\":\"direct\",\"is_preview\":false}",
+  "",
+  {
+   "content-type": "application/json",
+   "x-secondo-owner": "aa5388e2",
+   "x-secondo-session": "5f502046-4934-4af4-a294-b6645eafae45"
+  }
+ ]
+]
